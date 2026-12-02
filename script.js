@@ -344,11 +344,11 @@ function showWelcomeOffer() {
           video: "VideoF2.mp4",
           description:   "🌟 Static Premium",
           tarifs: [
-            { weight: "5G", price: 90.0 },
-            { weight: "10G", price: 170.0 },
-            { weight: "20G", price: 330.0 },
-            { weight: "50G", price: 700.0 },
-            { weight: "100G", price: 1300.0 },
+            { weight: "5G", price: 80.0, oldPrice: 90.0, badge: "🔥 PROMO" },
+            { weight: "10G", price: 140.0, oldPrice: 170.0, badge: "🔥 PROMO" },
+            { weight: "20G", price: 260.0, oldPrice: 330.0, badge: "🔥 PROMO" },
+            { weight: "50G", price: 650.0, oldPrice: 700.0, badge: "🔥 PROMO" },
+            { weight: "100G", price: 1250.0, oldPrice: 1300.0, badge: "🔥 PROMO" },
           ],
         },
          {
@@ -362,11 +362,11 @@ function showWelcomeOffer() {
           video: "VideoSZ.mp4",
           description:   "🌟 Static Premium",
           tarifs: [
-            { weight: "5G", price: 90.0 },
-            { weight: "10G", price: 170.0 },
-            { weight: "20G", price: 330.0 },
-            { weight: "50G", price: 700.0 },
-            { weight: "100G", price: 1300.0 },
+            { weight: "5G", price: 80.0, oldPrice: 90.0, badge: "🔥 PROMO" },
+            { weight: "10G", price: 140.0, oldPrice: 170.0, badge: "🔥 PROMO" },
+            { weight: "20G", price: 260.0, oldPrice: 330.0, badge: "🔥 PROMO" },
+            { weight: "50G", price: 650.0, oldPrice: 700.0, badge: "🔥 PROMO" },
+            { weight: "100G", price: 1250.0, oldPrice: 1300.0, badge: "🔥 PROMO" },
           ],
         },
          {
@@ -380,11 +380,11 @@ function showWelcomeOffer() {
           video: "VideoWZ.mp4",
           description:   "🌟 Static Premium",
           tarifs: [
-            { weight: "5G", price: 90.0 },
-            { weight: "10G", price: 170.0 },
-            { weight: "20G", price: 330.0 },
-            { weight: "50G", price: 700.0 },
-            { weight: "100G", price: 1300.0 },
+            { weight: "5G", price: 80.0, oldPrice: 90.0, badge: "🔥 PROMO" },
+            { weight: "10G", price: 140.0, oldPrice: 170.0, badge: "🔥 PROMO" },
+            { weight: "20G", price: 260.0, oldPrice: 330.0, badge: "🔥 PROMO" },
+            { weight: "50G", price: 650.0, oldPrice: 700.0, badge: "🔥 PROMO" },
+            { weight: "100G", price: 1250.0, oldPrice: 1300.0, badge: "🔥 PROMO" },
           ],
         },
       ],
@@ -408,11 +408,11 @@ function showWelcomeOffer() {
           video: "VideoPM.mp4",
           description:   "❄️ FreshFrozen",
           tarifs: [
-            { weight: "5G", price: 80.0 },
-            { weight: "10G", price: 150.0 },
-            { weight: "20G", price: 290.0 },
-            { weight: "50G", price: 600.0 },
-            { weight: "100G", price: 1150.0 },
+            { weight: "5G", price: 70.0, oldPrice: 80.0, badge: "🔥 PROMO" },
+            { weight: "10G", price: 120.0, oldPrice: 150.0, badge: "🔥 PROMO" },
+            { weight: "20G", price: 230.0, oldPrice: 290.0, badge: "🔥 PROMO" },
+            { weight: "50G", price: 500.0, oldPrice: 600.0, badge: "🔥 PROMO" },
+            { weight: "100G", price: 950.0, oldPrice: 1150.0, badge: "🔥 PROMO" },
           ],
         },
         {
@@ -426,11 +426,11 @@ function showWelcomeOffer() {
           video: "VideoMZ.mp4",
           description:   "❄️ FreshFrozen",
           tarifs: [
-            { weight: "5G", price: 80.0 },
-            { weight: "10G", price: 150.0 },
-            { weight: "20G", price: 290.0 },
-            { weight: "50G", price: 600.0 },
-            { weight: "100G", price: 1150.0 },
+            { weight: "5G", price: 70.0, oldPrice: 80.0, badge: "🔥 PROMO" },
+            { weight: "10G", price: 120.0, oldPrice: 150.0, badge: "🔥 PROMO" },
+            { weight: "20G", price: 230.0, oldPrice: 290.0, badge: "🔥 PROMO" },
+            { weight: "50G", price: 500.0, oldPrice: 600.0, badge: "🔥 PROMO" },
+            { weight: "100G", price: 950.0, oldPrice: 1150.0, badge: "🔥 PROMO" },
           ],
         },
         {
@@ -444,11 +444,11 @@ function showWelcomeOffer() {
           video: "VideoGMO.mp4",
           description:   "❄️ FreshFrozen",
           tarifs: [
-            { weight: "5G", price: 80.0 },
-            { weight: "10G", price: 150.0 },
-            { weight: "20G", price: 290.0 },
-            { weight: "50G", price: 600.0 },
-            { weight: "100G", price: 1150.0 },
+            { weight: "5G", price: 70.0, oldPrice: 80.0, badge: "🔥 PROMO" },
+            { weight: "10G", price: 120.0, oldPrice: 150.0, badge: "🔥 PROMO" },
+            { weight: "20G", price: 230.0, oldPrice: 290.0, badge: "🔥 PROMO" },
+            { weight: "50G", price: 500.0, oldPrice: 600.0, badge: "🔥 PROMO" },
+            { weight: "100G", price: 950.0, oldPrice: 1150.0, badge: "🔥 PROMO" },
           ],
         },
         {
@@ -462,11 +462,11 @@ function showWelcomeOffer() {
           video: "VideoM.mp4",
           description:   "❄️ FreshFrozen",
           tarifs: [
-            { weight: "5G", price: 80.0 },
-            { weight: "10G", price: 150.0 },
-            { weight: "20G", price: 290.0 },
-            { weight: "50G", price: 600.0 },
-            { weight: "100G", price: 1150.0 },
+            { weight: "5G", price: 70.0, oldPrice: 80.0, badge: "🔥 PROMO" },
+            { weight: "10G", price: 120.0, oldPrice: 150.0, badge: "🔥 PROMO" },
+            { weight: "20G", price: 230.0, oldPrice: 290.0, badge: "🔥 PROMO" },
+            { weight: "50G", price: 500.0, oldPrice: 600.0, badge: "🔥 PROMO" },
+            { weight: "100G", price: 950.0, oldPrice: 1150.0, badge: "🔥 PROMO" },
           ],
         },
         {
@@ -480,11 +480,11 @@ function showWelcomeOffer() {
           video: "VideoMP.mov",
           description:   "❄️ FreshFrozen",
           tarifs: [
-            { weight: "5G", price: 80.0 },
-            { weight: "10G", price: 150.0 },
-            { weight: "20G", price: 290.0 },
-            { weight: "50G", price: 600.0 },
-            { weight: "100G", price: 1150.0 },
+            { weight: "5G", price: 70.0, oldPrice: 80.0, badge: "🔥 PROMO" },
+            { weight: "10G", price: 120.0, oldPrice: 150.0, badge: "🔥 PROMO" },
+            { weight: "20G", price: 230.0, oldPrice: 290.0, badge: "🔥 PROMO" },
+            { weight: "50G", price: 500.0, oldPrice: 600.0, badge: "🔥 PROMO" },
+            { weight: "100G", price: 950.0, oldPrice: 1150.0, badge: "🔥 PROMO" },
           ],
         },
         {
@@ -498,11 +498,11 @@ function showWelcomeOffer() {
           video: "VideoF.mp4",
           description:   "❄️ FreshFrozen",
           tarifs: [
-            { weight: "5G", price: 80.0 },
-            { weight: "10G", price: 150.0 },
-            { weight: "20G", price: 290.0 },
-            { weight: "50G", price: 600.0 },
-            { weight: "100G", price: 1150.0 },
+            { weight: "5G", price: 70.0, oldPrice: 80.0, badge: "🔥 PROMO" },
+            { weight: "10G", price: 120.0, oldPrice: 150.0, badge: "🔥 PROMO" },
+            { weight: "20G", price: 230.0, oldPrice: 290.0, badge: "🔥 PROMO" },
+            { weight: "50G", price: 500.0, oldPrice: 600.0, badge: "🔥 PROMO" },
+            { weight: "100G", price: 950.0, oldPrice: 1150.0, badge: "🔥 PROMO" },
           ],
         },
         {
@@ -516,11 +516,11 @@ function showWelcomeOffer() {
           video: "VideoSBG.mp4",
           description:   "❄️ FreshFrozen",
           tarifs: [
-            { weight: "5G", price: 80.0 },
-            { weight: "10G", price: 150.0 },
-            { weight: "20G", price: 290.0 },
-            { weight: "50G", price: 600.0 },
-            { weight: "100G", price: 1150.0 },
+            { weight: "5G", price: 70.0, oldPrice: 80.0, badge: "🔥 PROMO" },
+            { weight: "10G", price: 120.0, oldPrice: 150.0, badge: "🔥 PROMO" },
+            { weight: "20G", price: 230.0, oldPrice: 290.0, badge: "🔥 PROMO" },
+            { weight: "50G", price: 500.0, oldPrice: 600.0, badge: "🔥 PROMO" },
+            { weight: "100G", price: 950.0, oldPrice: 1150.0, badge: "🔥 PROMO" },
           ],
         },
         {
@@ -534,11 +534,11 @@ function showWelcomeOffer() {
           video: "VideoICC.mov",
           description:   "❄️ FreshFrozen",
           tarifs: [
-            { weight: "5G", price: 80.0 },
-            { weight: "10G", price: 150.0 },
-            { weight: "20G", price: 290.0 },
-            { weight: "50G", price: 600.0 },
-            { weight: "100G", price: 1150.0 },
+            { weight: "5G", price: 70.0, oldPrice: 80.0, badge: "🔥 PROMO" },
+            { weight: "10G", price: 120.0, oldPrice: 150.0, badge: "🔥 PROMO" },
+            { weight: "20G", price: 230.0, oldPrice: 290.0, badge: "🔥 PROMO" },
+            { weight: "50G", price: 500.0, oldPrice: 600.0, badge: "🔥 PROMO" },
+            { weight: "100G", price: 950.0, oldPrice: 1150.0, badge: "🔥 PROMO" },
           ],
         },
       ],
@@ -1098,6 +1098,32 @@ function showWelcomeOffer() {
 
   // PACKS : prix et compositions. Les packs utilisent le panier existant.
   const presentationPacks = [
+    // 3 nouveaux packs TerpValley : variantes sélectionnables sur les fiches.
+    {
+      id: "terp-frozen-25", price: 260, title: "Pack FreshFrozen TerpValley ❄️",
+      logo: "FarmTerpValley.jpg", subtitle: "5 × 5 g FreshFrozen au choix · 25 g",
+      sections: [{ title: "Composition", items: ["5 portions de 5 g, variétés FreshFrozen TerpValley au choix (25 g)"] }],
+      choices: [{ title: "FreshFrozen — 5 portions de 5 g", weight: "5 g", count: 5,
+        options: ["ICC x TropCherry 🍦🍒", "SB x Gold Cherry 🔱🍊🍒🟣✨", "Fanta 🥤🧡", "MaroccanPeach 🇲🇦🍑", "Maracuya 🥭🌴", "GMO 🧄🧅⛽️", "MelonZ 🍈🍭", "Permanant Maker 🍬🇺🇸"] }]
+    },
+    {
+      id: "terp-static-24", price: 290, title: "Pack Static TerpValley 🥇",
+      logo: "FarmTerpValley.jpg", subtitle: "3 × 8 g Static au choix · 24 g",
+      sections: [{ title: "Composition", items: ["3 portions de 8 g, variétés Static Premium TerpValley au choix (24 g)"] }],
+      choices: [{ title: "Static — 3 portions de 8 g", weight: "8 g", count: 3,
+        options: ["WatermelonZ 🍉🍭", "Slapz 💥⛽️", "FFx26mm 🍒🍊🏔️"] }]
+    },
+    {
+      id: "terp-mix-20", price: 240, title: "Pack Mix TerpValley 🔥",
+      logo: "FarmTerpValley.jpg", subtitle: "2 × 5 g Frozen + 2 × 5 g Static · 20 g",
+      sections: [{ title: "Composition", items: ["2 portions de 5 g FreshFrozen au choix (10 g)", "2 portions de 5 g Static au choix (10 g)"] }],
+      choices: [
+        { title: "Frozen — 2 portions de 5 g", weight: "5 g", count: 2,
+          options: ["ICC x TropCherry 🍦🍒", "SB x Gold Cherry 🔱🍊🍒🟣✨", "Fanta 🥤🧡", "MaroccanPeach 🇲🇦🍑", "Maracuya 🥭🌴", "GMO 🧄🧅⛽️", "MelonZ 🍈🍭", "Permanant Maker 🍬🇺🇸"] },
+        { title: "Static — 2 portions de 5 g", weight: "5 g", count: 2,
+          options: ["WatermelonZ 🍉🍭", "Slapz 💥⛽️", "FFx26mm 🍒🍊🏔️"] }
+      ]
+    },
    /*  { id: "terpvalley", price: 170, title: "Pack 1 — TerpValley 🏜️", logo: "FarmTerpValley.jpg", subtitle: "11 variétés · 11 g (8 g Frozen + 3 g Static)", sections: [
       { title: "FreshFrozen Premium — 8 g", items: ["ICC x TropCherry 🍦🍒 — 1 g", "SB x Gold Cherry 🔱🍊🍒🟣✨ — 1 g", "Fanta 🥤🧡 — 1 g", "MaroccanPeach 🇲🇦🍑 — 1 g", "Maracuya 🥭🌴 — 1 g", "GMO 🧄🧅⛽️ — 1 g", "MelonZ 🍈🍭 — 1 g", "Permanant Maker 🍬🇺🇸 — 1 g"] },
       { title: "Static Premium — 3 g", items: ["WatermelonZ 🍉🍭 — 1 g", "Slapz 💥⛽️ — 1 g", "FFx26mm 🍒🍊🏔️ — 1 g"] }
@@ -1188,6 +1214,42 @@ function showWelcomeOffer() {
       detail.append(h3, ul);
     });
 
+    // Choix des variétés, conservés dans le panier et le message récapitulatif.
+    if (pack.choices && pack.choices.length) {
+      const selectorPanel = document.createElement("div");
+      selectorPanel.className = "packs-choice-panel";
+      const heading = document.createElement("h3");
+      heading.textContent = "🌿 Choisis les variétés de ton pack";
+      selectorPanel.appendChild(heading);
+      pack.choices.forEach((group, groupIndex) => {
+        const groupTitle = document.createElement("h4");
+        groupTitle.textContent = group.title;
+        selectorPanel.appendChild(groupTitle);
+        for (let slot = 0; slot < group.count; slot++) {
+          const label = document.createElement("label");
+          label.className = "packs-choice-label";
+          label.textContent = `${slot + 1}. ${group.weight} — `;
+          const select = document.createElement("select");
+          select.className = "packs-strain-choice";
+          select.dataset.groupIndex = String(groupIndex);
+          select.dataset.slotIndex = String(slot);
+          const placeholder = document.createElement("option");
+          placeholder.value = "";
+          placeholder.textContent = "Choisir une variété";
+          select.appendChild(placeholder);
+          group.options.forEach((name, optionIndex) => {
+            const option = document.createElement("option");
+            option.value = String(optionIndex);
+            option.textContent = name;
+            select.appendChild(option);
+          });
+          label.appendChild(select);
+          selectorPanel.appendChild(label);
+        }
+      });
+      detail.appendChild(selectorPanel);
+    }
+
     // Tarif et bouton d'achat sous la composition du pack.
     const priceLabel = document.createElement("p");
     priceLabel.className = "packs-detail-price";
@@ -1252,6 +1314,7 @@ function showWelcomeOffer() {
       id: `farm-${categoryId}-${index}`,
       name,
       image: farmLogos[name] || "",
+      badgeText: name === "TerpValley 🏜️" ? `🔥 PROMO EN COURS · ${products.length} produits` : undefined,
       products,
     }));
     // Les produits sont désormais accessibles depuis category.farms.
@@ -1361,6 +1424,8 @@ function showWelcomeOffer() {
   // --- MODIFIÉ : renderHomePage ---
 
   function renderHomePage() {
+    const promoMenu = document.getElementById("terpvalley-promo");
+    if (promoMenu) promoMenu.hidden = currentView !== "categories";
     // Toujours afficher le conteneur principal des filtres
     filterContainer.style.display = "flex";
 
@@ -1715,10 +1780,11 @@ function showWelcomeOffer() {
       card.innerHTML = `
             ${imgHTML}
             ${product.outOfStock ? '<span class="sold-out-badge">RUPTURE DE STOCK</span>' : ''}
+                ${product.tarifs.some(t => Number.isFinite(t.oldPrice) && t.oldPrice > t.price) ? '<span class="terp-promo-badge">🔥 PROMO</span>' : ''}
             <div class="info">
                 <div class="name">${product.name} ${flagHTML}</div>
                 <div class="farm">${product.farm}</div> 
-                <div class="price">${product.tarifs[0].price.toFixed(2)}€</div>
+                <div class="price">${Number.isFinite(product.tarifs[0].oldPrice) && product.tarifs[0].oldPrice > product.tarifs[0].price ? `<span class="old-price">${product.tarifs[0].oldPrice.toFixed(2)}€</span>` : ""}<span class="current-price">${product.tarifs[0].price.toFixed(2)}€</span></div>
             </div>
         `;
       productListContainer.appendChild(card);
@@ -1778,10 +1844,11 @@ function showWelcomeOffer() {
       card.innerHTML = `
                 <img src="${product.image}" alt="${product.name}">
                 ${product.outOfStock ? '<span class="sold-out-badge">RUPTURE DE STOCK</span>' : ''}
+                ${product.tarifs.some(t => Number.isFinite(t.oldPrice) && t.oldPrice > t.price) ? '<span class="terp-promo-badge">🔥 PROMO</span>' : ''}
                 <div class="info">
                     <div class="name">${product.name} ${flagHTML}</div>
                     <div class="farm">${product.farm}</div>
-                    <div class="price">${product.tarifs[0].price.toFixed(2)}€</div>
+                    <div class="price">${Number.isFinite(product.tarifs[0].oldPrice) && product.tarifs[0].oldPrice > product.tarifs[0].price ? `<span class="old-price">${product.tarifs[0].oldPrice.toFixed(2)}€</span>` : ""}<span class="current-price">${product.tarifs[0].price.toFixed(2)}€</span></div>
                 </div>
             `;
       productListContainer.appendChild(card);
@@ -2258,7 +2325,39 @@ function showWelcomeOffer() {
     const pack = presentationPacks.find((p) => p.id === packId);
     if (!pack) return;
 
-    const cartItemId = `presentation-pack-${pack.id}`;
+    // Les packs à composer conservent chaque variété choisie séparément.
+    let selectedContents = pack.sections.map((section) => ({
+      title: section.title, items: [...section.items]
+    }));
+    let signature = "standard";
+    if (pack.choices && pack.choices.length) {
+      const packDetail = productListContainer.querySelector(".packs-product-detail");
+      if (!packDetail) return;
+      const choiceSignature = [];
+      selectedContents = [];
+      for (let groupIndex = 0; groupIndex < pack.choices.length; groupIndex++) {
+        const group = pack.choices[groupIndex];
+        const items = [];
+        for (let slotIndex = 0; slotIndex < group.count; slotIndex++) {
+          const select = packDetail.querySelector(
+            `.packs-strain-choice[data-group-index="${groupIndex}"][data-slot-index="${slotIndex}"]`
+          );
+          if (!select || select.value === "") {
+            if (select) select.focus();
+            showNotification("⚠️ Choisis toutes les variétés du pack.");
+            return;
+          }
+          const idx = Number(select.value);
+          if (!Number.isInteger(idx) || !group.options[idx]) return;
+          choiceSignature.push(idx);
+          items.push(`${slotIndex + 1}. ${group.weight} — ${group.options[idx]}`);
+        }
+        selectedContents.push({ title: group.title, items });
+      }
+      signature = choiceSignature.join("-");
+    }
+
+    const cartItemId = `presentation-pack-${pack.id}-${signature}`;
     const existingItem = cart.find((item) => item.id === cartItemId);
     const pricePending = !(Number.isFinite(pack.price) && pack.price >= 0);
     const unitPrice = pricePending ? 0 : pack.price;
@@ -2278,15 +2377,12 @@ function showWelcomeOffer() {
         unitPrice,
         totalPrice: unitPrice,
         pricePending,
-        packContents: pack.sections.map((section) => ({
-          title: section.title,
-          items: [...section.items],
-        })),
+        packContents: selectedContents,
       });
     }
     renderCart();
-    tg.HapticFeedback.notificationOccurred("success");
-    showNotification("✅ Pack ajouté au panier !");
+    if (tg.HapticFeedback) tg.HapticFeedback.notificationOccurred("success");
+    showNotification("✅ Pack ajouté au panier avec tes choix !");
   }
 
   // Ajoute le paramètre 'variant' à la fin
@@ -2530,6 +2626,34 @@ function showWelcomeOffer() {
   // Clics sur le reste de la page
   document.body.addEventListener("click", async function (e) {
     const target = e.target;
+
+    const promoNav = target.closest("[data-promo-destination]");
+    if (promoNav) {
+      const destination = promoNav.dataset.promoDestination;
+      currentFilters.searchTerm = "";
+      currentFilters.farm = "all";
+      currentFilters.quality = "all";
+      const searchBox = document.getElementById("search-filter");
+      const qualitySelect = document.getElementById("quality-filter");
+      if (searchBox) searchBox.value = "";
+      if (qualitySelect) qualitySelect.value = "all";
+      if (destination === "Packs") {
+        currentView = "pack_presentation";
+        currentCategoryId = "Packs";
+        selectedPresentationPack = null;
+      } else {
+        const category = appData.find((c) => c.id === destination);
+        const terpFarm = category && category.farms &&
+          category.farms.find((f) => f.name === "TerpValley 🏜️");
+        if (!terpFarm) return;
+        currentView = "products";
+        currentCategoryId = destination;
+        currentFarmId = terpFarm.id;
+      }
+      renderHomePage();
+      showPage("page-home");
+      return;
+    }
 
     if (target.closest("#copy-order-btn")) {
       let message = formatOrderMessage();

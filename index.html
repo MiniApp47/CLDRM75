@@ -1646,6 +1646,42 @@
 
 
 
+
+        /* PROMO TERPVALLEY : bannière d'accueil et prix barrés. */
+        #terpvalley-promo[hidden] { display:none !important; }
+        .terp-promo {
+            margin:14px 15px 3px; padding:19px 15px; border-radius:20px;
+            border:1px solid #ffc06d;
+            background:linear-gradient(130deg,#331051 0%,#6e198c 54%,#9f3719 100%);
+            box-shadow:0 10px 24px #0008, 0 0 17px #e7656070;
+            color:white; text-align:center;
+        }
+        .terp-promo-tag {font-size:.67rem;font-weight:800;letter-spacing:.14em;color:#ffe09a;}
+        .terp-promo h2 {margin:9px 0;font-size:clamp(1.05rem,4.7vw,1.4rem);line-height:1.3;letter-spacing:.02em;}
+        .terp-promo p {font-size:.85rem;line-height:1.55;margin:9px auto 16px;color:#f8e9ff;}
+        .terp-promo p strong {color:#ffd69a;}
+        .terp-promo-nav {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;}
+        .terp-promo-nav button {
+            min-width:0;min-height:44px;border:1px solid #ffffff80;border-radius:11px;
+            color:white;background:#14072a9e;font-weight:750;font-size:.81rem;cursor:pointer;
+            transition:transform .15s,background .15s;
+        }
+        .terp-promo-nav button:active {transform:scale(.97);background:#8e28da;}
+        .terp-promo-badge {
+            position:absolute;top:8px;left:8px;z-index:4;
+            padding:6px 9px;border-radius:8px;background:#ffb930;
+            color:#250c27;font-size:.70rem;font-weight:900;box-shadow:0 2px 6px #0005;
+        }
+        .product-card .price .old-price {display:inline-block;margin-right:8px;color:#5a3151;text-decoration:line-through;opacity:.82;}
+        .product-card .price .current-price {font-weight:900;}
+        /* Composition personnalisable des packs : choix des variétés. */
+        .packs-choice-panel {margin:15px 0;padding:16px;border:1px solid #8e28da;border-radius:15px;background:#2c1642;}
+        .packs-choice-panel h3 {margin:0 0 14px;color:#ffcb98;}
+        .packs-choice-panel h4 {margin:18px 0 10px;font-size:.91rem;color:#f3ddff;}
+        .packs-choice-label {display:block;margin:10px 0;font-size:.85rem;color:#e9d8fa;}
+        .packs-strain-choice {display:block;width:100%;margin-top:5px;border:1px solid #9a5dcf;
+            border-radius:10px;padding:12px 9px;background:#170b25;color:#fff;font-size:.88rem;}
+
         /* CAPTCHA CALIDREAM — écran bloquant à l'entrée */
         #calidream-captcha {
             position: fixed;
@@ -1952,6 +1988,17 @@
                 <span class="cart-count">0</span>
             </button>
         </div>
+
+        <section id="terpvalley-promo" class="terp-promo" aria-label="Promotions TerpValley">
+            <div class="terp-promo-tag">⚡ OFFRE EN COURS ⚡</div>
+            <h2>🔥 PROMO SUR TERPVALLEY 🔥</h2>
+            <p>FreshFrozen Premium dès <strong>70 € les 5 g</strong> · Static Premium dès <strong>80 € les 5 g</strong></p>
+            <div class="terp-promo-nav">
+                <button type="button" data-promo-destination="Frozen">❄️ Frozen</button>
+                <button type="button" data-promo-destination="Static">🥇 Static</button>
+                <button type="button" data-promo-destination="Packs">🎁 3 packs</button>
+            </div>
+        </section>
 
         <div class="filters">
             <div class="filter-input-wrapper" style="display:none ;">
