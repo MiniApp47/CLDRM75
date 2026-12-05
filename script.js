@@ -586,6 +586,28 @@ Une Boxe contient:
 
       products: [
          {
+          id: "Single Source 🥇",
+          flag: "🇺🇸",
+          name: "Single Source 🥇",
+          farm: "CaliPlate 🇺🇸🏝️",
+          promoEligible: true,
+          type: "👑 Static USA",
+          image: "ProductSS.jpg",
+          video: "VideoSS.mp4",
+          description:   "2k25/2k26🇺🇸: (COLD CURING)",
+          variantTitle: 'Saveurs ❄️ :',
+          jars: [
+              { name: 'Zoap ', emoji: '🇺🇸', colorClass: 'style-purple' },
+              { name: 'CandyFumes ', emoji: '🇺🇸', colorClass: 'style-orange' },
+                ],
+          tarifs: [
+            { weight: "2G", price: 60.0 },
+            { weight: "5G", price: 120.0 },
+            { weight: "10G", price: 230.0 },
+            { weight: "20G", price: 410.0 },
+          ],
+        },
+         {
           id: "Purple Dream💜✨",
           flag: "🇺🇸",
           name: "Purple Dream💜✨",
@@ -1333,6 +1355,7 @@ Une Boxe contient:
     "TerpValley 🏜️": "FarmTerpValley.jpg",
     "ByUsForYou 🛍️": "FarmByUsForYou.jpg",
     "HashForceOne ✈️🇺🇸": "FarmHashForceOne.jpg",
+    "CaliPlate 🇺🇸🏝️": "FarmCaliPlate.jpg",
   };
 
 ["Static", "Frozen", "HashUS"].forEach((categoryId) => {
