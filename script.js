@@ -195,6 +195,40 @@ function showWelcomeOffer() {
   // --- DONNÉES DE L'APPLICATION (CALIDREAM) ---
   const appData = [
        {
+    id: "PRÉ-ROLL🥊🇺🇸",
+    name: "PRÉ-ROLL🥊🇺🇸",
+    type: "PRÉ-ROLL🥊🇺🇸",
+    quality: "PRÉ-ROLL🥊🇺🇸",
+    image: "CategPre.png",
+
+      products: [
+        {
+          id: "🇺🇸TYSON 2.0",
+          flag: "🇺🇸",
+          name: "🇺🇸TYSON 2.0",
+          farm: "PIGEON SHORTS PRÉ-ROLL🥊🇺🇸",
+          promoEligible: true,
+          type: "PRÉ-ROLL🥊🇺🇸",
+          image: "ProductTY.jpg",
+          video: "VideoTY.mp4",
+          description:   `ℹ️nfo:
+
+Une boîte contient :
+🗃️5 G Total
+💨 7 MINI PRE-ROLLS
+
+Une Boxe contient:
+10 boite (Boxe sous blister)`,
+          tarifs: [
+            { weight: "1 boite", price: 130.0 },
+            { weight: "2 boites", price: 250.0 },
+            { weight: "5 boites", price: 550.0 },
+            { weight: "1 boxe", price: 900.0 },
+          ],
+        },
+      ],
+    },
+       {
     id: "ICE 🧊",
     name: "ICE 🧊",
     type: "ICE 🧊",
